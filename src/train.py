@@ -61,3 +61,4 @@ model_path = models_folder / "student_model.pkl"
 joblib.dump(model, model_path)
 
 print(f"Model saved successfully at: {model_path}")
+print("GitHub Actions Pipeline Test")
