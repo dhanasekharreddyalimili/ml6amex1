@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+.venv/
+.vscode/
+
+# Ignore generated model files
+models/
+
+# Environment files
+.env
+
+# Windows files
+Thumbs.db
