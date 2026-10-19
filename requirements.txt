@@ -3,3 +3,4 @@ scikit-learn
 joblib
 azure-ai-ml
 azure-identity
+azure-identity
